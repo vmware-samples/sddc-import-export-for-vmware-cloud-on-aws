@@ -1,4 +1,4 @@
-certifi==2023.7.22
+certifi==2026.10.18
 chardet==5.2.0
 configparser==6.0.0
 idna==3.4
